@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Sentinel Visibility keeps small businesses active and visible online with done-for-you social posting. No effort required. Starting at $149/month.">
+<meta property="og:title" content="Sentinel Visibility | Keep Your Business Visible Online"/>
+<meta property="og:description" content="Done-for-you social posting for small businesses. Stay visible. Stay relevant. No effort required."/>
+<meta property="og:image" content="https://www.sentinel-visibility.com/assets/sentinel-eye.png"/>
+<meta property="og:url" content="https://www.sentinel-visibility.com"/>
+<meta property="og:type" content="website"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<title>Sentinel Visibility | Keep Your Business Visible Online</title>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#060D22;--navy2:#091440;--navy3:#0C1A50;--gold:#C8A030;--gold-light:#E0B84A;--blue:#5BA3D9;--white:#FFFFFF;--gray:#7A8BA8;--muted:rgba(255,255,255,0.5);--border:rgba(255,255,255,0.07);--gold-border:rgba(200,160,48,0.25);}
+*{margin:0;padding:0;box-sizing:border-box;}html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;background:var(--navy);color:var(--white);overflow-x:hidden;}
+a{text-decoration:none;color:inherit;}img{display:block;}
+@keyframes pulse{0%,100%{opacity:0.4;}50%{opacity:0.7;}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity 0.65s ease,transform 0.65s ease;}
+.reveal.visible{opacity:1;transform:translateY(0);}
+nav{position:fixed;top:0;left:0;right:0;z-index:200;height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 5%;background:rgba(6,13,34,0.94);backdrop-filter:blur(16px);border-bottom:1px solid var(--gold-border);transition:background 0.3s;}
+.nav-left{display:flex;align-items:center;gap:12px;}
+.nav-logo-img{width:40px;height:40px;object-fit:contain;}
+.nav-brand{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;}
+.nav-brand em{color:var(--blue);font-style:normal;}
+.nav-links{display:flex;gap:36px;}
+.nav-links a{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted);transition:color 0.2s;}
+.nav-links a:hover{color:var(--gold);}
+.nav-cta{background:var(--gold);color:var(--navy);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;padding:10px 26px;border:none;cursor:pointer;display:inline-block;transition:background 0.2s;}
+.nav-cta:hover{background:var(--gold-light);}
+.hero{min-height:100vh;background:linear-gradient(140deg,#040A18 0%,#091440 45%,#0C1A50 75%,#060D22 100%);display:flex;align-items:center;padding:100px 5% 80px;position:relative;overflow:hidden;}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(91,163,217,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(91,163,217,0.04) 1px,transparent 1px);background-size:64px 64px;}
+.hero-glow{position:absolute;right:-100px;top:30%;width:700px;height:500px;background:radial-gradient(ellipse,rgba(91,163,217,0.07) 0%,transparent 65%);animation:pulse 8s ease-in-out infinite;}
+.hero-inner{max-width:1200px;margin:0 auto;width:100%;display:grid;grid-template-columns:1.1fr 0.9fr;gap:60px;align-items:center;position:relative;z-index:2;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:24px;}
+.hero-eyebrow::before{content:'';width:32px;height:1px;background:var(--gold);}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,5vw,64px);font-weight:600;line-height:1.08;color:var(--white);margin-bottom:24px;}
+.hero-h1 em{color:var(--blue);font-style:normal;}
+.hero-rule{width:48px;height:2px;background:linear-gradient(to right,var(--gold),transparent);margin-bottom:24px;}
+.hero-sub{font-size:16px;color:var(--muted);line-height:1.75;max-width:480px;margin-bottom:40px;}
+.hero-btns{display:flex;gap:16px;flex-wrap:wrap;}
+.btn-gold{background:var(--gold);color:var(--navy);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;padding:14px 36px;border:none;cursor:pointer;display:inline-block;transition:background 0.2s,transform 0.15s;}
+.btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.25);color:var(--white);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:500;padding:14px 36px;cursor:pointer;display:inline-block;transition:border-color 0.2s,color 0.2s,transform 0.15s;}
+.btn-ghost:hover{border-color:var(--gold);color:var(--gold);transform:translateY(-2px);}
+.hero-right{display:flex;justify-content:center;align-items:center;}
+.hero-icon-wrap{position:relative;}
+.hero-icon-glow{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:400px;height:400px;background:radial-gradient(ellipse,rgba(91,163,217,0.12) 0%,transparent 65%);animation:pulse 4s ease-in-out infinite;}
+.hero-icon{width:300px;height:auto;position:relative;z-index:2;filter:drop-shadow(0 0 40px rgba(91,163,217,0.2));}
+.hero-stats{display:flex;gap:40px;margin-top:48px;padding-top:40px;border-top:1px solid var(--border);}
+.hero-stat-num{font-family:'Cormorant Garamond',serif;font-size:32px;color:var(--gold);font-weight:600;}
+.hero-stat-label{font-size:11px;color:var(--muted);letter-spacing:0.5px;margin-top:2px;}
+.section{padding:96px 5%;}
+.section-inner{max-width:1200px;margin:0 auto;}
+.eyebrow{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:var(--gold);margin-bottom:12px;display:flex;align-items:center;gap:10px;}
+.eyebrow::before{content:'';width:24px;height:1px;background:var(--gold);}
+.section-h2{font-family:'Cormorant Garamond',serif;font-size:clamp(30px,4vw,46px);font-weight:600;line-height:1.15;color:var(--white);margin-bottom:16px;}
+.section-h2 em{color:var(--blue);font-style:normal;}
+.rule{width:40px;height:1px;background:linear-gradient(to right,var(--gold),transparent);margin-bottom:24px;}
+.section-sub{font-size:15px;color:var(--muted);line-height:1.75;max-width:540px;}
+.problem{background:linear-gradient(180deg,#040A18 0%,#060D22 100%);}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.stat-card{padding:28px 24px;background:rgba(9,20,64,0.6);border:1px solid var(--gold-border);text-align:center;}
+.stat-num{font-family:'Cormorant Garamond',serif;font-size:46px;color:var(--gold);font-weight:600;line-height:1;}
+.stat-label{font-size:11px;color:var(--muted);margin-top:8px;line-height:1.5;}
+.how{background:#060D22;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);margin-top:56px;}
+.step{background:var(--navy);padding:40px 28px;position:relative;overflow:hidden;transition:background 0.3s;}
+.step:hover{background:var(--navy2);}
+.step::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(to right,var(--gold),transparent);}
+.step-num{font-family:'Cormorant Garamond',serif;font-size:64px;color:rgba(200,160,48,0.1);font-weight:700;line-height:1;margin-bottom:20px;}
+.step-title{font-size:13px;font-weight:600;letter-spacing:1px;color:var(--white);margin-bottom:10px;text-transform:uppercase;}
+.step-body{font-size:13px;color:var(--muted);line-height:1.7;}
+.pricing{background:linear-gradient(180deg,#060D22 0%,#040A18 100%);}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border);margin-top:56px;}
+.plan{background:var(--navy);padding:40px 32px;display:flex;flex-direction:column;position:relative;transition:background 0.3s;}
+.plan:hover{background:var(--navy2);}
+.plan.featured{background:var(--navy2);border:1px solid var(--gold-border);}
+.plan-badge{position:absolute;top:0;right:32px;background:var(--gold);color:var(--navy);font-size:9px;letter-spacing:2px;text-transform:uppercase;font-weight:700;padding:5px 14px;}
+.plan-name{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:16px;}
+.plan-price{font-family:'Cormorant Garamond',serif;font-size:56px;font-weight:600;color:var(--white);line-height:1;margin-bottom:8px;}
+.plan-price sup{font-size:22px;vertical-align:top;margin-top:14px;display:inline-block;}
+.plan-mo{font-size:13px;color:var(--gray);margin-bottom:20px;}
+.plan-desc{font-size:13px;color:var(--muted);line-height:1.65;padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid var(--border);}
+.plan-section{font-size:9px;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,0.3);margin-bottom:12px;margin-top:20px;}
+.plan-list{list-style:none;flex:1;}
+.plan-list li{font-size:13px;color:rgba(255,255,255,0.7);line-height:1.75;padding:3px 0 3px 18px;position:relative;}
+.plan-list li::before{content:'--';position:absolute;left:0;color:var(--gold);font-size:10px;top:8px;}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0;}
+.chip{font-size:10px;letter-spacing:1px;background:rgba(91,163,217,0.08);border:1px solid rgba(91,163,217,0.2);color:var(--blue);padding:3px 10px;}
+.plan-turnaround{font-size:11px;color:rgba(255,255,255,0.28);font-style:italic;line-height:1.5;margin:16px 0;}
+.plan-btn{margin-top:auto;padding-top:28px;}
+.plan-btn a{display:block;text-align:center;padding:13px;font-size:10px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;border:1px solid rgba(255,255,255,0.15);color:var(--white);transition:border-color 0.2s,background 0.2s,color 0.2s;}
+.plan-btn a:hover{border-color:var(--gold);color:var(--gold);}
+.plan.featured .plan-btn a{background:var(--gold);color:var(--navy);border-color:var(--gold);}
+.plan.featured .plan-btn a:hover{background:var(--gold-light);}
+.addons{background:#040A18;border-top:1px solid var(--border);}
+.addon-table{margin-top:48px;border:1px solid var(--border);}
+.addon-row{display:flex;justify-content:space-between;align-items:center;padding:20px 32px;border-bottom:1px solid var(--border);transition:background 0.2s;}
+.addon-row:last-child{border-bottom:none;}
+.addon-row:hover{background:rgba(9,20,64,0.4);}
+.addon-name{font-size:14px;color:rgba(255,255,255,0.75);}
+.addon-price{font-family:'Cormorant Garamond',serif;font-size:18px;color:var(--gold);font-weight:600;}
+.scope{background:#060D22;}
+.scope-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;margin-top:56px;}
+.scope-card{padding:40px;border:1px solid var(--border);}
+.scope-card.yes{border-color:var(--gold-border);}
+.scope-head{font-size:10px;letter-spacing:3px;text-transform:uppercase;margin-bottom:24px;}
+.scope-head.yes{color:var(--gold);}
+.scope-head.no{color:var(--gray);}
+.scope-list{list-style:none;}
+.scope-list li{font-size:13px;line-height:1.8;padding:10px 0 10px 24px;position:relative;border-bottom:1px solid var(--border);}
+.scope-list li:last-child{border-bottom:none;}
+.scope-list li::before{position:absolute;left:0;top:12px;}
+.scope-list.yes li{color:rgba(255,255,255,0.75);}
+.scope-list.yes li::before{content:'✓';color:var(--gold);}
+.scope-list.no li{color:rgba(255,255,255,0.28);}
+.scope-list.no li::before{content:'×';color:rgba(255,255,255,0.2);}
+.faq-bg{background:linear-gradient(180deg,#060D22,#040A18);}
+.faq-list{margin-top:56px;max-width:760px;}
+.faq-item{border-bottom:1px solid var(--border);padding:28px 0;cursor:pointer;}
+.faq-q{font-size:15px;font-weight:500;color:var(--white);display:flex;justify-content:space-between;align-items:center;gap:20px;}
+.faq-toggle{color:var(--gold);font-size:22px;font-weight:300;flex-shrink:0;transition:transform 0.3s;line-height:1;}
+.faq-item.open .faq-toggle{transform:rotate(45deg);}
+.faq-a{font-size:13px;color:var(--muted);line-height:1.75;max-height:0;overflow:hidden;transition:max-height 0.4s ease,padding 0.3s;}
+.faq-item.open .faq-a{max-height:200px;padding-top:14px;}
+.final-cta{background:linear-gradient(135deg,#091440 0%,#0C1A50 50%,#091440 100%);padding:120px 5%;text-align:center;border-top:1px solid var(--gold-border);position:relative;overflow:hidden;}
+.cta-glow{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:800px;height:400px;background:radial-gradient(ellipse,rgba(91,163,217,0.06) 0%,transparent 65%);}
+.final-cta .eyebrow{justify-content:center;}
+.final-cta .eyebrow::before{display:none;}
+.final-cta h2{font-family:'Cormorant Garamond',serif;font-size:clamp(32px,5vw,52px);font-weight:600;color:var(--white);margin-bottom:20px;position:relative;}
+.final-cta p{font-size:15px;color:var(--muted);max-width:500px;margin:0 auto 40px;line-height:1.75;position:relative;}
+.contact-form{max-width:480px;margin:0 auto 0;display:flex;flex-direction:column;gap:12px;position:relative;}
+.contact-form input,.contact-form select{background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);color:var(--white);font-family:'DM Sans',sans-serif;font-size:14px;padding:14px 16px;outline:none;transition:border-color 0.2s;width:100%;}
+.contact-form input::placeholder{color:rgba(255,255,255,0.3);}
+.contact-form input:focus,.contact-form select:focus{border-color:var(--gold);}
+.contact-form select{color:rgba(255,255,255,0.5);}
+.contact-form select option{background:#091440;color:var(--white);}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.form-submit{background:var(--gold);color:var(--navy);font-size:11px;letter-spacing:2.5px;text-transform:uppercase;font-weight:600;padding:16px;border:none;cursor:pointer;width:100%;transition:background 0.2s;margin-top:8px;}
+.form-submit:hover{background:var(--gold-light);}
+.form-note{font-size:11px;color:rgba(255,255,255,0.25);text-align:center;margin-top:8px;}
+footer{background:#030810;border-top:1px solid var(--gold-border);padding:64px 5% 40px;}
+.footer-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:48px;padding-bottom:48px;border-bottom:1px solid var(--border);}
+.footer-brand{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;margin-bottom:8px;}
+.footer-brand em{color:var(--blue);font-style:normal;}
+.footer-logo{width:44px;margin-top:16px;opacity:0.75;}
+.footer-tagline{font-size:12px;color:var(--gray);line-height:1.65;margin-top:10px;max-width:220px;}
+.footer-socials{display:flex;gap:10px;margin-top:24px;}
+.social-btn{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;border:1px solid var(--border);color:var(--muted);padding:6px 14px;transition:border-color 0.2s,color 0.2s;}
+.social-btn:hover{border-color:var(--gold);color:var(--gold);}
+.footer-col-head{font-size:10px;letter-spacing:3px;text-transform:uppercase;color:var(--gold);margin-bottom:20px;}
+.footer-col-links{list-style:none;}
+.footer-col-links li{margin-bottom:10px;}
+.footer-col-links a{font-size:13px;color:var(--muted);transition:color 0.2s;}
+.footer-col-links a:hover{color:var(--white);}
+.footer-bottom{max-width:1200px;margin:28px auto 0;display:flex;justify-content:space-between;align-items:center;}
+.footer-copy{font-size:11px;color:rgba(255,255,255,0.2);}
+.footer-legal{display:flex;gap:24px;}
+.footer-legal a{font-size:11px;color:rgba(255,255,255,0.2);transition:color 0.2s;}
+.footer-legal a:hover{color:var(--muted);}
+@media(max-width:900px){.hero-inner{grid-template-columns:1fr;}.hero-right{display:none;}.hero-stats{flex-wrap:wrap;gap:24px;}.problem-grid{grid-template-columns:1fr;}.steps{grid-template-columns:1fr 1fr;}.plans{grid-template-columns:1fr;}.scope-grid{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}.nav-links{display:none;}.form-row{grid-template-columns:1fr;}}
+@media(max-width:600px){.steps{grid-template-columns:1fr;}.stat-grid{grid-template-columns:1fr 1fr;}.footer-grid{grid-template-columns:1fr;}.hero-stats{gap:16px;}nav{padding:0 20px;}.section{padding:72px 20px;}.hero{padding:100px 20px 60px;}.final-cta{padding:80px 20px;}}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-left">
+    <img class="nav-logo-img" src="/assets/sentinel-eye.webp" alt="Sentinel Visibility" width="40" height="40"/>
+    <div class="nav-brand">Sentinel <em>Visibility</em></div>
+  </div>
+  <div class="nav-links">
+    <a href="#how">How It Works</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta">Get Started</a>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-eyebrow">Done-for-You Social Presence</div>
+      <h1 class="hero-h1">Keeping Your Business <em>Visible.</em><br>Without the Hassle.</h1>
+      <div class="hero-rule"></div>
+      <p class="hero-sub">Most small businesses look inactive online not because they closed, but because no one had time to post. Sentinel Visibility handles that for you, every week, without you lifting a finger.</p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-gold">Get Started</a>
+        <a href="#how" class="btn-ghost">How It Works</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hero-stat-num">Weekly</div><div class="hero-stat-label">Consistent posting, every week</div></div>
+        <div><div class="hero-stat-num">Fully</div><div class="hero-stat-label">Managed for you, end to end</div></div>
+        <div><div class="hero-stat-num">Fast</div><div class="hero-stat-label">Simple onboarding, quick setup</div></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-icon-wrap">
+        <div class="hero-icon-glow"></div>
+        <img class="hero-icon" src="/assets/sentinel-eye.webp" alt="Sentinel Visibility" width="300" height="300"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section problem" id="problem">
+  <div class="section-inner">
+    <div class="problem-grid">
+      <div class="reveal">
+        <div class="eyebrow">The Problem</div>
+        <h2 class="section-h2">Most Businesses Look <em>Inactive</em> Online</h2>
+        <div class="rule"></div>
+        <p class="section-sub">Customers check online before they visit or call. When they see outdated social media, old posts, or no activity at all, they move on. Not because your business is bad, but because it looks like nobody is home.</p>
+        <p style="font-size:14px;color:var(--muted);line-height:1.75;margin-top:16px;">Sentinel Visibility keeps your profiles active, current, and professional, without you having to log in, write a single caption, or think about it at all.</p>
+      </div>
+      <div class="stat-grid reveal">
+        <div class="stat-card"><div class="stat-num">6mo+</div><div class="stat-label">Average gap since last post for most small business social accounts</div></div>
+        <div class="stat-card"><div class="stat-num">5min</div><div class="stat-label">Is all it takes for a customer to judge your business online and move on</div></div>
+        <div class="stat-card"><div class="stat-num">1/wk</div><div class="stat-label">Is all it takes to look active, current, and worth calling</div></div>
+        <div class="stat-card"><div class="stat-num">$0</div><div class="stat-label">Effort required from you once we are set up and running</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section how" id="how">
+  <div class="section-inner">
+    <div class="eyebrow reveal">The Process</div>
+    <h2 class="section-h2 reveal">How Sentinel Visibility <em>Works</em></h2>
+    <div class="rule reveal"></div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-num">01</div><div class="step-title">We Learn Your Business</div><div class="step-body">We learn about your services, location, and branding so every post feels authentic and specific to you.</div></div>
+      <div class="step reveal"><div class="step-num">02</div><div class="step-title">We Create Your Content</div><div class="step-body">We write and design simple, professional posts tailored to your business and your local audience.</div></div>
+      <div class="step reveal"><div class="step-num">03</div><div class="step-title">We Schedule and Post</div><div class="step-body">We publish to your platforms on a consistent schedule. You never log in. We handle everything end to end.</div></div>
+      <div class="step reveal"><div class="step-num">04</div><div class="step-title">You Stay Visible</div><div class="step-body">Your business looks active and current every week. Customers see a business that is open, professional, and worth contacting.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section pricing" id="pricing">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Pricing</div>
+    <h2 class="section-h2 reveal">Simple, <em>Transparent</em> Plans</h2>
+    <div class="rule reveal"></div>
+    <p class="section-sub reveal">No contracts after onboarding. No hidden fees. No complexity. Pick the plan that fits your business and we handle the rest.</p>
+    <div class="plans">
+      <div class="plan reveal">
+        <div class="plan-name">Presence Plan</div>
+        <div class="plan-price"><sup>$</sup>149</div>
+        <div class="plan-mo">per month</div>
+        <div class="plan-desc">For small businesses that need a consistent, professional online presence without managing social media themselves.</div>
+        <div class="plan-section">Includes</div>
+        <ul class="plan-list">
+          <li>2 posts per week</li>
+          <li>Up to 3 social platforms</li>
+          <li>Branded post formatting</li>
+          <li>Caption writing</li>
+          <li>Scheduling and publishing</li>
+          <li>Basic profile optimization</li>
+          <li>Consistent posting calendar</li>
+          <li>Light content customization by industry</li>
+        </ul>
+        <div class="plan-section">Platforms</div>
+        <div class="chips"><span class="chip">Facebook</span><span class="chip">Instagram</span><span class="chip">X (Twitter)</span></div>
+        <div class="plan-turnaround">Setup within 5 business days after onboarding assets received.</div>
+        <div class="plan-btn"><a href="#contact">Get Started</a></div>
+      </div>
+      <div class="plan featured reveal">
+        <div class="plan-badge">Most Popular</div>
+        <div class="plan-name">Visibility Plan</div>
+        <div class="plan-price"><sup>$</sup>249</div>
+        <div class="plan-mo">per month</div>
+        <div class="plan-desc">For businesses wanting a stronger multi-platform presence with enhanced branding and consistent visibility across more channels.</div>
+        <div class="plan-section">Includes</div>
+        <ul class="plan-list">
+          <li>3 posts per week</li>
+          <li>Up to 4 social platforms</li>
+          <li>Custom-branded post formatting</li>
+          <li>Caption writing and formatting</li>
+          <li>Scheduling and publishing</li>
+          <li>Monthly content planning</li>
+          <li>Google Business Profile updates</li>
+          <li>Basic engagement monitoring</li>
+          <li>Priority content scheduling</li>
+          <li>Seasonal and promotional content</li>
+        </ul>
+        <div class="plan-section">Platforms</div>
+        <div class="chips"><span class="chip">Facebook</span><span class="chip">Instagram</span><span class="chip">X (Twitter)</span><span class="chip">LinkedIn</span><span class="chip">Google Business</span></div>
+        <div class="plan-turnaround">Priority scheduling. Content turnaround 3 to 5 business days.</div>
+        <div class="plan-btn"><a href="#contact">Request Setup</a></div>
+      </div>
+      <div class="plan reveal">
+        <div class="plan-name">Authority Plan</div>
+        <div class="plan-price"><sup>$</sup>449</div>
+        <div class="plan-mo">per month</div>
+        <div class="plan-desc">For businesses that want a high-frequency, polished presence across multiple platforms with monthly visibility reviews.</div>
+        <div class="plan-section">Includes</div>
+        <ul class="plan-list">
+          <li>5 posts per week</li>
+          <li>Up to 5 platforms</li>
+          <li>Higher-frequency branded posting</li>
+          <li>Short-form video and reel formatting</li>
+          <li>Monthly visibility review call (30 min)</li>
+          <li>Enhanced profile monitoring</li>
+          <li>Google Business Profile updates</li>
+          <li>Priority turnaround</li>
+          <li>Promotional campaign support</li>
+          <li>Branded seasonal content</li>
+        </ul>
+        <div class="plan-section">Platforms</div>
+        <div class="chips"><span class="chip">Facebook</span><span class="chip">Instagram</span><span class="chip">X (Twitter)</span><span class="chip">LinkedIn</span><span class="chip">TikTok</span><span class="chip">Google Business</span></div>
+        <div class="plan-turnaround">Highest priority. Expedited content adjustments when needed.</div>
+        <div class="plan-btn"><a href="#contact">Book a Call</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section addons" id="addons">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Optional</div>
+    <h2 class="section-h2 reveal">Add-On <em>Services</em></h2>
+    <div class="rule reveal"></div>
+    <div class="addon-table reveal">
+      <div class="addon-row"><span class="addon-name">Additional Social Platform</span><span class="addon-price">$39/mo per platform</span></div>
+      <div class="addon-row"><span class="addon-name">Google Business Profile Management</span><span class="addon-price">$49/month</span></div>
+      <div class="addon-row"><span class="addon-name">Rush / Same-Day Post Request</span><span class="addon-price">$25/request</span></div>
+      <div class="addon-row"><span class="addon-name">Simple Landing Page Setup</span><span class="addon-price">Starting at $299</span></div>
+      <div class="addon-row"><span class="addon-name">Custom Branding Refresh</span><span class="addon-price">Custom Quote</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section scope" id="scope">
+  <div class="section-inner">
+    <div class="eyebrow reveal">Transparency</div>
+    <h2 class="section-h2 reveal">What Is <em>Included</em> and What Is Not</h2>
+    <div class="rule reveal"></div>
+    <div class="scope-grid">
+      <div class="scope-card yes reveal">
+        <div class="scope-head yes">Included With All Plans</div>
+        <ul class="scope-list yes">
+          <li>Done-for-you social posting</li>
+          <li>Platform scheduling and publishing</li>
+          <li>Professional branded post formatting</li>
+          <li>Visibility-focused content approach</li>
+          <li>Consistent weekly posting calendar</li>
+        </ul>
+      </div>
+      <div class="scope-card reveal">
+        <div class="scope-head no">Not Included</div>
+        <ul class="scope-list no">
+          <li>Paid advertising management</li>
+          <li>SEO services</li>
+          <li>Full marketing campaigns</li>
+          <li>Direct message management</li>
+          <li>Sales funnel creation</li>
+          <li>Website development beyond add-ons</li>
+          <li>Unlimited revisions</li>
+          <li>Professional photography or videography</li>
+          <li>Community management</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section faq-bg" id="faq">
+  <div class="section-inner">
+    <div class="eyebrow reveal">FAQ</div>
+    <h2 class="section-h2 reveal">Common <em>Questions</em></h2>
+    <div class="rule reveal"></div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><div class="faq-q">Is this a full social media marketing agency?<span class="faq-toggle">+</span></div><div class="faq-a">No. Sentinel Visibility is a visibility maintenance service, not a marketing agency. We focus on keeping your business looking active and professional online without the complexity or cost of traditional agency work.</div></div>
+      <div class="faq-item"><div class="faq-q">Do I need to provide content?<span class="faq-toggle">+</span></div><div class="faq-a">Not necessarily. We create branded content using your business information, services, website, and any branding assets you have. If you want to provide your own photos or specific updates, we can incorporate those too.</div></div>
+      <div class="faq-item"><div class="faq-q">Can I cancel anytime?<span class="faq-toggle">+</span></div><div class="faq-a">Yes. Plans are month-to-month after the initial 90-day onboarding period. No long-term contracts required.</div></div>
+      <div class="faq-item"><div class="faq-q">Do you manage paid ads?<span class="faq-toggle">+</span></div><div class="faq-a">No. Sentinel Visibility focuses exclusively on organic visibility and consistent social presence. Paid advertising is a separate service not included in any plan.</div></div>
+      <div class="faq-item"><div class="faq-q">Can you use my existing branding?<span class="faq-toggle">+</span></div><div class="faq-a">Yes. Logos, colors, photos, and branding guidelines can all be incorporated into your content from day one.</div></div>
+      <div class="faq-item"><div class="faq-q">How long does setup take?<span class="faq-toggle">+</span></div><div class="faq-a">Initial setup is completed within 5 business days after we receive your onboarding information. Priority plans move faster.</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="final-cta" id="contact">
+  <div class="cta-glow"></div>
+  <div class="eyebrow reveal" style="justify-content:center;">Get Started</div>
+  <h2 class="reveal">Your Business Should Not Look Inactive Online</h2>
+  <p class="reveal">Tell us about your business and we will reach out within one business day to get you set up.</p>
+  <form class="contact-form reveal" onsubmit="handleSubmit(event)">
+    <div class="form-row">
+      <input type="text" placeholder="Your Name" required/>
+      <input type="text" placeholder="Business Name" required/>
+    </div>
+    <input type="email" placeholder="Email Address" required/>
+    <input type="tel" placeholder="Phone Number (optional)"/>
+    <select>
+      <option value="" disabled selected>Which plan interests you?</option>
+      <option>Presence Plan — $149/mo</option>
+      <option>Visibility Plan — $249/mo</option>
+      <option>Authority Plan — $449/mo</option>
+      <option>Not sure yet</option>
+    </select>
+    <button type="submit" class="form-submit">Send My Request</button>
+    <div class="form-note">We respond within one business day. No spam. No pressure.</div>
+  </form>
+</section>
+
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Sentinel <em>Visibility</em></div>
+      <img src="/assets/sentinel-eye.webp" class="footer-logo" alt="Sentinel Visibility" width="44" height="44"/>
+      <p class="footer-tagline">Keeping your business active and visible online. Done for you. Every week.</p>
+      <div class="footer-socials">
+        <a class="social-btn" href="https://www.facebook.com/profile.php?id=61589167380682" target="_blank" rel="noopener">FB</a>
+        <a class="social-btn" href="https://www.instagram.com/sentinelvisibility/" target="_blank" rel="noopener">IG</a>
+        <a class="social-btn" href="https://x.com/GoSentinelViz" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+    <div>
+      <div class="footer-col-head">Quick Links</div>
+      <ul class="footer-col-links">
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Get Started</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Follow Us</div>
+      <ul class="footer-col-links">
+        <li><a href="https://www.facebook.com/profile.php?id=61589167380682" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.instagram.com/sentinelvisibility/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://x.com/GoSentinelViz" target="_blank" rel="noopener">X (Twitter)</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="footer-col-head">Contact</div>
+      <ul class="footer-col-links">
+        <li><a href="mailto:hello@sentinel-visibility.com">hello@sentinel-visibility.com</a></li>
+        <li><a href="tel:+19192831791">(919) 283-1791</a></li>
+        <li><a href="https://www.sentinel-visibility.com">sentinel-visibility.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span class="footer-copy">© 2025 Sentinel Visibility. All rights reserved.</span>
+    <div class="footer-legal">
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/privacy">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const obs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.querySelectorAll('.faq-item').forEach(item=>{
+  item.querySelector('.faq-q').addEventListener('click',()=>{
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(!open)item.classList.add('open');
+  });
+});
+window.addEventListener('scroll',()=>{
+  document.getElementById('nav').style.background=window.scrollY>40?'rgba(6,13,34,0.99)':'rgba(6,13,34,0.94)';
+});
+function handleSubmit(e){
+  e.preventDefault();
+  const btn=e.target.querySelector('.form-submit');
+  btn.textContent='Request Sent!';
+  btn.style.background='#2a6a2a';
+  btn.disabled=true;
+  setTimeout(()=>{
+    window.location.href='mailto:hello@sentinel-visibility.com?subject=Sentinel Visibility Inquiry&body=I am interested in learning more about Sentinel Visibility.';
+  },800);
+}
+</script>
+</body>
+</html>
